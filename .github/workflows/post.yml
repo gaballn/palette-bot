@@ -1,0 +1,46 @@
+name: Palette du jour
+
+on:
+  schedule:
+    - cron: "37 16 * * *"   # tous les jours vers 17h37 (Paris, heure d'hiver)
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publier sur Threads ? (sinon : images seulement)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+
+      - name: Générer le carrousel
+        id: gen
+        run: python post.py --render-only
+
+      - name: Mettre les images en ligne (commit)
+        run: |
+          git config user.name "palette-bot"
+          git config user.email "palette-bot@users.noreply.github.com"
+          git add posts history.json
+          git commit -m "Palettes ${{ steps.gen.outputs.dir }}"
+          git push
+          sleep 20
+
+      - name: Publier sur Threads
+        if: ${{ vars.AUTO_PUBLISH == 'true' && (github.event_name == 'schedule' || inputs.publish) }}
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+        run: |
+          python post.py --publish-dir "${{ steps.gen.outputs.dir }}"
+          git add posts && git commit -m "Publié ${{ steps.gen.outputs.dir }}" && git push

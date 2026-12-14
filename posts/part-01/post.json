@@ -1,0 +1,97 @@
+{
+ "part": 1,
+ "caption": "4 color combos for your next design (pt.01)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Mystery Mint",
+     "hex": "#BBEFD3"
+    },
+    {
+     "name": "Slick Blue",
+     "hex": "#73CCD8"
+    },
+    {
+     "name": "Coastline Blue",
+     "hex": "#4398BC"
+    },
+    {
+     "name": "Black Emerald",
+     "hex": "#12221D"
+    }
+   ]
+  },
+  {
+   "kind": "soft_pop",
+   "colors": [
+    {
+     "name": "Lavender Mist",
+     "hex": "#E5E5FA"
+    },
+    {
+     "name": "Pink Pearl",
+     "hex": "#E7ACCF"
+    },
+    {
+     "name": "Lounge Green",
+     "hex": "#8BA97F"
+    },
+    {
+     "name": "Kettle Black",
+     "hex": "#141314"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Burnt Coffee",
+     "hex": "#271B10"
+    },
+    {
+     "name": "Roast Coffee",
+     "hex": "#704341"
+    },
+    {
+     "name": "Almost Mauve",
+     "hex": "#E5D9D6"
+    },
+    {
+     "name": "Summer Sky",
+     "hex": "#38B0DE"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Cannon Black",
+     "hex": "#251706"
+    },
+    {
+     "name": "Dirt Yellow",
+     "hex": "#926E2E"
+    },
+    {
+     "name": "More Melon",
+     "hex": "#E0E3C8"
+    },
+    {
+     "name": "Mystic Iris",
+     "hex": "#8596D2"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}

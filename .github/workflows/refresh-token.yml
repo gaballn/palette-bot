@@ -1,0 +1,23 @@
+name: Renouveler le jeton Threads
+
+on:
+  schedule:
+    - cron: "11 3 1,15 * *"   # le 1er et le 15 de chaque mois
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Refresh + mise à jour du secret
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          NEW=$(python post.py --refresh-token)
+          echo "::add-mask::$NEW"
+          gh secret set THREADS_TOKEN --body "$NEW" --repo "${{ github.repository }}"
