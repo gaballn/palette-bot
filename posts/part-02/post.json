@@ -1,0 +1,97 @@
+{
+ "part": 2,
+ "caption": "4 color combos for your next design (pt.02)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Southern Blue",
+     "hex": "#365787"
+    },
+    {
+     "name": "Juicy Peach",
+     "hex": "#D99290"
+    },
+    {
+     "name": "Soft Moss",
+     "hex": "#CCE1C7"
+    },
+    {
+     "name": "Seal Brown",
+     "hex": "#321414"
+    }
+   ]
+  },
+  {
+   "kind": "soft_pop",
+   "colors": [
+    {
+     "name": "Mimi Pink",
+     "hex": "#FFDAE9"
+    },
+    {
+     "name": "Grim Pink",
+     "hex": "#DEADAF"
+    },
+    {
+     "name": "Water Fern",
+     "hex": "#75B790"
+    },
+    {
+     "name": "Matt Black",
+     "hex": "#151515"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Lisbon Brown",
+     "hex": "#423921"
+    },
+    {
+     "name": "Cocktail Olive",
+     "hex": "#9FA36C"
+    },
+    {
+     "name": "Authentic Tan",
+     "hex": "#EADDC6"
+    },
+    {
+     "name": "Mecca Orange",
+     "hex": "#BD5745"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Cynical Black",
+     "hex": "#171717"
+    },
+    {
+     "name": "Obscure Olive",
+     "hex": "#4A5D23"
+    },
+    {
+     "name": "Aspen Mist",
+     "hex": "#CFD7CB"
+    },
+    {
+     "name": "Mega Magenta",
+     "hex": "#D767AD"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
