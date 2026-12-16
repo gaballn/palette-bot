@@ -1,0 +1,97 @@
+{
+ "part": 4,
+ "caption": "4 color combos for your next design (pt.04)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Velvet Black",
+     "hex": "#241F20"
+    },
+    {
+     "name": "Cinnamon Cherry",
+     "hex": "#794344"
+    },
+    {
+     "name": "Pink Clay",
+     "hex": "#FFD5D1"
+    },
+    {
+     "name": "Deep Turquoise",
+     "hex": "#01B0BD"
+    }
+   ]
+  },
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Lovely Linen",
+     "hex": "#DBCEAC"
+    },
+    {
+     "name": "Tan Green",
+     "hex": "#A9BE70"
+    },
+    {
+     "name": "Cosmic Green",
+     "hex": "#30A877"
+    },
+    {
+     "name": "Super Black",
+     "hex": "#221100"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Action Green",
+     "hex": "#00504B"
+    },
+    {
+     "name": "Violet Velvet",
+     "hex": "#B19CD9"
+    },
+    {
+     "name": "Aria Ivory",
+     "hex": "#F9E8D8"
+    },
+    {
+     "name": "Viola Black",
+     "hex": "#2F2A41"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Aged Pine",
+     "hex": "#363E31"
+    },
+    {
+     "name": "Gallery Green",
+     "hex": "#88A385"
+    },
+    {
+     "name": "Fragile Fern",
+     "hex": "#EFF2DB"
+    },
+    {
+     "name": "Brick Orange",
+     "hex": "#C14A09"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
