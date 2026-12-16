@@ -1,0 +1,97 @@
+{
+ "part": 3,
+ "caption": "4 color combos for your next design (pt.03)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Eerie Black",
+     "hex": "#1B1B1B"
+    },
+    {
+     "name": "Classic Olive",
+     "hex": "#685E3F"
+    },
+    {
+     "name": "Handmade Linen",
+     "hex": "#DDD6B7"
+    },
+    {
+     "name": "Bright Lavender",
+     "hex": "#BF94E4"
+    }
+   ]
+  },
+  {
+   "kind": "soft_pop",
+   "colors": [
+    {
+     "name": "Diluted Mint",
+     "hex": "#DAF4EA"
+    },
+    {
+     "name": "Afternoon Sky",
+     "hex": "#87CEEB"
+    },
+    {
+     "name": "Almond Rose",
+     "hex": "#CC8888"
+    },
+    {
+     "name": "Pot Black",
+     "hex": "#161616"
+    }
+   ]
+  },
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Miami White",
+     "hex": "#CCCCEE"
+    },
+    {
+     "name": "Lilac Pink",
+     "hex": "#C09DC8"
+    },
+    {
+     "name": "Cosmetic Red",
+     "hex": "#A56078"
+    },
+    {
+     "name": "Piano Black",
+     "hex": "#17171A"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Bruised Plum",
+     "hex": "#3B1921"
+    },
+    {
+     "name": "Velvet Wine",
+     "hex": "#9A435D"
+    },
+    {
+     "name": "Forgotten Pink",
+     "hex": "#FFD9D6"
+    },
+    {
+     "name": "Pool Green",
+     "hex": "#00AF9D"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
