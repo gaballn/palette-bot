@@ -1,0 +1,97 @@
+{
+ "part": 5,
+ "caption": "4 color combos for your next design (pt.05)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Azure Sky",
+     "hex": "#B0E0F6"
+    },
+    {
+     "name": "Carolina Blue",
+     "hex": "#8AB8FE"
+    },
+    {
+     "name": "Ontario Violet",
+     "hex": "#777CB0"
+    },
+    {
+     "name": "Dynamic Black",
+     "hex": "#1F1C1D"
+    }
+   ]
+  },
+  {
+   "kind": "soft_pop",
+   "colors": [
+    {
+     "name": "Moon White",
+     "hex": "#EAF4FC"
+    },
+    {
+     "name": "Merry Pink",
+     "hex": "#EAC8DA"
+    },
+    {
+     "name": "Faded Green",
+     "hex": "#7BB274"
+    },
+    {
+     "name": "Smoky Black",
+     "hex": "#100C08"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Dark Maroon",
+     "hex": "#3C0008"
+    },
+    {
+     "name": "Roasted Coffee",
+     "hex": "#684134"
+    },
+    {
+     "name": "Prairie Rose",
+     "hex": "#F2C8BE"
+    },
+    {
+     "name": "Caribbean Blue",
+     "hex": "#1AC1DD"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Cocoa Brown",
+     "hex": "#35281E"
+    },
+    {
+     "name": "Grey Green",
+     "hex": "#86A17D"
+    },
+    {
+     "name": "Washed Sage",
+     "hex": "#DEDFCC"
+    },
+    {
+     "name": "Glowing Scarlet",
+     "hex": "#BD4649"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
