@@ -1,0 +1,97 @@
+{
+ "part": 6,
+ "caption": "4 color combos for your next design (pt.06)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Black Velvet",
+     "hex": "#222233"
+    },
+    {
+     "name": "Mid Blue",
+     "hex": "#276AB3"
+    },
+    {
+     "name": "Cyber Lavender",
+     "hex": "#E6E6FA"
+    },
+    {
+     "name": "Vivid Amber",
+     "hex": "#CC9900"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Cheerful Wine",
+     "hex": "#7E4258"
+    },
+    {
+     "name": "Green Smoke",
+     "hex": "#9CA664"
+    },
+    {
+     "name": "Wizard White",
+     "hex": "#DFF1FD"
+    },
+    {
+     "name": "Terminal Black",
+     "hex": "#2B322D"
+    }
+   ]
+  },
+  {
+   "kind": "soft_pop",
+   "colors": [
+    {
+     "name": "Bean White",
+     "hex": "#EBF0E4"
+    },
+    {
+     "name": "Misty Jade",
+     "hex": "#ACD0BB"
+    },
+    {
+     "name": "Pale Purple",
+     "hex": "#B790D4"
+    },
+    {
+     "name": "Binary Black",
+     "hex": "#010101"
+    }
+   ]
+  },
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Canton Jade",
+     "hex": "#BAE7C7"
+    },
+    {
+     "name": "Soft Turquoise",
+     "hex": "#74CED2"
+    },
+    {
+     "name": "Blue Ocean",
+     "hex": "#009DC4"
+    },
+    {
+     "name": "Noble Black",
+     "hex": "#202124"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
