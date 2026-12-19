@@ -1,0 +1,97 @@
+{
+ "part": 7,
+ "caption": "4 color combos for your next design (pt.07)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Black Olive",
+     "hex": "#3B3C36"
+    },
+    {
+     "name": "Lady Fern",
+     "hex": "#8FA174"
+    },
+    {
+     "name": "Atlas White",
+     "hex": "#EDE5CF"
+    },
+    {
+     "name": "Robust Orange",
+     "hex": "#C4633E"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Guerrilla Forest",
+     "hex": "#142D25"
+    },
+    {
+     "name": "Egyptian Teal",
+     "hex": "#008C8D"
+    },
+    {
+     "name": "Endless Sky",
+     "hex": "#CAE3EA"
+    },
+    {
+     "name": "Passion Pink",
+     "hex": "#E57681"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Valiant Violet",
+     "hex": "#3E4371"
+    },
+    {
+     "name": "Powder Blush",
+     "hex": "#D8948B"
+    },
+    {
+     "name": "Jade Mist",
+     "hex": "#D6E9D7"
+    },
+    {
+     "name": "American Bronze",
+     "hex": "#391802"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Ink Black",
+     "hex": "#252024"
+    },
+    {
+     "name": "Purple Brown",
+     "hex": "#673A3F"
+    },
+    {
+     "name": "Delicate Pink",
+     "hex": "#E4CFD3"
+    },
+    {
+     "name": "Message Green",
+     "hex": "#37B8AF"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
