@@ -1,0 +1,97 @@
+{
+ "part": 8,
+ "caption": "4 color combos for your next design (pt.08)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Washed Black",
+     "hex": "#1F262A"
+    },
+    {
+     "name": "Amazing Sky",
+     "hex": "#017F9D"
+    },
+    {
+     "name": "Morning Mist",
+     "hex": "#E5EDF1"
+    },
+    {
+     "name": "Slippery Salmon",
+     "hex": "#F87E63"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Spanish Plum",
+     "hex": "#5C3357"
+    },
+    {
+     "name": "Antique Gold",
+     "hex": "#B59E5F"
+    },
+    {
+     "name": "Forgotten Blue",
+     "hex": "#C0E5EC"
+    },
+    {
+     "name": "Gold Black",
+     "hex": "#2A2424"
+    }
+   ]
+  },
+  {
+   "kind": "soft_pop",
+   "colors": [
+    {
+     "name": "Touching White",
+     "hex": "#F4E1D7"
+    },
+    {
+     "name": "Paris Mint",
+     "hex": "#C9C79A"
+    },
+    {
+     "name": "Caribbean Sky",
+     "hex": "#819ECB"
+    },
+    {
+     "name": "Glossy Black",
+     "hex": "#110011"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Wet Charcoal",
+     "hex": "#222023"
+    },
+    {
+     "name": "Soldier Green",
+     "hex": "#545A2C"
+    },
+    {
+     "name": "April Mist",
+     "hex": "#CCD9C9"
+    },
+    {
+     "name": "Sky Magenta",
+     "hex": "#CF71AF"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
