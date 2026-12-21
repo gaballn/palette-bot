@@ -1,0 +1,97 @@
+{
+ "part": 9,
+ "caption": "4 color combos for your next design (pt.09)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Morocco Brown",
+     "hex": "#442D21"
+    },
+    {
+     "name": "Grey Olive",
+     "hex": "#A19A7F"
+    },
+    {
+     "name": "Fire Mist",
+     "hex": "#FBD9C4"
+    },
+    {
+     "name": "Maple Red",
+     "hex": "#BF514E"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Verified Black",
+     "hex": "#232324"
+    },
+    {
+     "name": "Mountain Forest",
+     "hex": "#4D663E"
+    },
+    {
+     "name": "Herbal Mist",
+     "hex": "#D2E6D3"
+    },
+    {
+     "name": "Wild Orchid",
+     "hex": "#D979A2"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Chilled Wine",
+     "hex": "#6D4052"
+    },
+    {
+     "name": "Umbrella Green",
+     "hex": "#A2AF70"
+    },
+    {
+     "name": "Pale Sky",
+     "hex": "#BDF6FE"
+    },
+    {
+     "name": "Darkest Forest",
+     "hex": "#223311"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Lounge Violet",
+     "hex": "#5E336D"
+    },
+    {
+     "name": "Hammered Gold",
+     "hex": "#CB9D5E"
+    },
+    {
+     "name": "Barely Aqua",
+     "hex": "#BAE9E0"
+    },
+    {
+     "name": "Granite Brown",
+     "hex": "#3D2D24"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
