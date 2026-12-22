@@ -1,0 +1,97 @@
+{
+ "part": 10,
+ "caption": "4 color combos for your next design (pt.10)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Chocolate Plum",
+     "hex": "#3F2F31"
+    },
+    {
+     "name": "Creamy Caramel",
+     "hex": "#B3956C"
+    },
+    {
+     "name": "Ginger Cream",
+     "hex": "#EFE0D7"
+    },
+    {
+     "name": "Festival Orange",
+     "hex": "#DE5E3F"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Old Mauve",
+     "hex": "#673147"
+    },
+    {
+     "name": "Spinach Green",
+     "hex": "#909B4C"
+    },
+    {
+     "name": "Diluted Blue",
+     "hex": "#B8DEF2"
+    },
+    {
+     "name": "Blind Forest",
+     "hex": "#223300"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Arctic Brown",
+     "hex": "#4C381B"
+    },
+    {
+     "name": "Fresh Olive",
+     "hex": "#A69E73"
+    },
+    {
+     "name": "Nano White",
+     "hex": "#F2F0EA"
+    },
+    {
+     "name": "Bloody Salmon",
+     "hex": "#CC4433"
+    }
+   ]
+  },
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Aquatic Mist",
+     "hex": "#ADE6DB"
+    },
+    {
+     "name": "Arctic Ocean",
+     "hex": "#66C3D0"
+    },
+    {
+     "name": "Water Blue",
+     "hex": "#0E87CC"
+    },
+    {
+     "name": "Elite Teal",
+     "hex": "#133337"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
