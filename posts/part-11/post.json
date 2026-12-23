@@ -1,0 +1,97 @@
+{
+ "part": 11,
+ "caption": "4 color combos for your next design (pt.11)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Bruno Brown",
+     "hex": "#433430"
+    },
+    {
+     "name": "Chic Taupe",
+     "hex": "#AA9788"
+    },
+    {
+     "name": "Powdered Peach",
+     "hex": "#FDE2D1"
+    },
+    {
+     "name": "Obscure Orange",
+     "hex": "#BB5500"
+    }
+   ]
+  },
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Frozen Periwinkle",
+     "hex": "#C9D1EF"
+    },
+    {
+     "name": "Tropical Violet",
+     "hex": "#CDA5DF"
+    },
+    {
+     "name": "First Plum",
+     "hex": "#B87592"
+    },
+    {
+     "name": "Antique Burgundy",
+     "hex": "#352126"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Roman Bronze",
+     "hex": "#514100"
+    },
+    {
+     "name": "Tidal Teal",
+     "hex": "#43A7AA"
+    },
+    {
+     "name": "Sheer Lavender",
+     "hex": "#EFE2F2"
+    },
+    {
+     "name": "Natural Indigo",
+     "hex": "#003740"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Olive Brown",
+     "hex": "#645403"
+    },
+    {
+     "name": "Explorer Blue",
+     "hex": "#57A3B3"
+    },
+    {
+     "name": "Pale Blossom",
+     "hex": "#FDE1F0"
+    },
+    {
+     "name": "Indigo Black",
+     "hex": "#002E51"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
