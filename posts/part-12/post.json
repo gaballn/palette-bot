@@ -1,0 +1,97 @@
+{
+ "part": 12,
+ "caption": "4 color combos for your next design (pt.12)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Deep Brown",
+     "hex": "#342A2A"
+    },
+    {
+     "name": "Virtual Forest",
+     "hex": "#8AA56E"
+    },
+    {
+     "name": "Lemon White",
+     "hex": "#FBF6E0"
+    },
+    {
+     "name": "Wet Coral",
+     "hex": "#D1584C"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Possessed Plum",
+     "hex": "#773355"
+    },
+    {
+     "name": "Faded Khaki",
+     "hex": "#A5975B"
+    },
+    {
+     "name": "Summer Mist",
+     "hex": "#CBEAEE"
+    },
+    {
+     "name": "Graphite Black",
+     "hex": "#262A2B"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Black Coffee",
+     "hex": "#3E3231"
+    },
+    {
+     "name": "Vintage Gold",
+     "hex": "#B79E78"
+    },
+    {
+     "name": "Quartz White",
+     "hex": "#F3E8E1"
+    },
+    {
+     "name": "Deep Rose",
+     "hex": "#B25550"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Midnight Velvet",
+     "hex": "#2A2243"
+    },
+    {
+     "name": "Evening Lagoon",
+     "hex": "#5868AE"
+    },
+    {
+     "name": "Icy Lilac",
+     "hex": "#E6E9F9"
+    },
+    {
+     "name": "Faint Gold",
+     "hex": "#B59410"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
