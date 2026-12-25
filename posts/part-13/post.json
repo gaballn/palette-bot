@@ -1,0 +1,97 @@
+{
+ "part": 13,
+ "caption": "4 color combos for your next design (pt.13)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Black Chocolate",
+     "hex": "#441100"
+    },
+    {
+     "name": "Deep Umber",
+     "hex": "#694D3D"
+    },
+    {
+     "name": "Cultured Pearl",
+     "hex": "#E5DCD6"
+    },
+    {
+     "name": "High Blue",
+     "hex": "#4CA8E0"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Off Black",
+     "hex": "#303030"
+    },
+    {
+     "name": "Courtyard Green",
+     "hex": "#978D71"
+    },
+    {
+     "name": "Canyon Peach",
+     "hex": "#EEDACB"
+    },
+    {
+     "name": "Dark Orange",
+     "hex": "#C65102"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Kinetic Blue",
+     "hex": "#254D6A"
+    },
+    {
+     "name": "Bridal Rose",
+     "hex": "#D1949C"
+    },
+    {
+     "name": "Chrome Green",
+     "hex": "#E7EDDD"
+    },
+    {
+     "name": "Rare Wine",
+     "hex": "#3B2736"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Black Onyx",
+     "hex": "#2A272C"
+    },
+    {
+     "name": "Empire Violet",
+     "hex": "#9264A2"
+    },
+    {
+     "name": "Partial Pink",
+     "hex": "#FFEDF8"
+    },
+    {
+     "name": "Techno Green",
+     "hex": "#69AC58"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
