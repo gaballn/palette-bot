@@ -1,0 +1,97 @@
+{
+ "part": 14,
+ "caption": "4 color combos for your next design (pt.14)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Biscuit Cream",
+     "hex": "#F9CCB7"
+    },
+    {
+     "name": "Taiwan Gold",
+     "hex": "#C7AA71"
+    },
+    {
+     "name": "Trendy Green",
+     "hex": "#7E8424"
+    },
+    {
+     "name": "Blue Charcoal",
+     "hex": "#262B2F"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Urban Green",
+     "hex": "#005042"
+    },
+    {
+     "name": "Distinct Purple",
+     "hex": "#A294C9"
+    },
+    {
+     "name": "Porcelain Tan",
+     "hex": "#F7D8C4"
+    },
+    {
+     "name": "Russian Violet",
+     "hex": "#32174D"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Elite Blue",
+     "hex": "#1B3053"
+    },
+    {
+     "name": "Mega Blue",
+     "hex": "#366FA6"
+    },
+    {
+     "name": "Brilliant White",
+     "hex": "#E8EEFE"
+    },
+    {
+     "name": "Hotter Butter",
+     "hex": "#E68A00"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Smoky Charcoal",
+     "hex": "#34282C"
+    },
+    {
+     "name": "Proper Purple",
+     "hex": "#59476B"
+    },
+    {
+     "name": "First Lilac",
+     "hex": "#E7D6ED"
+    },
+    {
+     "name": "Olive Yellow",
+     "hex": "#C2B709"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
