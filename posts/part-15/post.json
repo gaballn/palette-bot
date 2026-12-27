@@ -1,0 +1,97 @@
+{
+ "part": 15,
+ "caption": "4 color combos for your next design (pt.15)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Burnt Maroon",
+     "hex": "#420303"
+    },
+    {
+     "name": "Deco Red",
+     "hex": "#824942"
+    },
+    {
+     "name": "Floral Linen",
+     "hex": "#F5E2DE"
+    },
+    {
+     "name": "Pure Cyan",
+     "hex": "#36BFA8"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Army Green",
+     "hex": "#4B5320"
+    },
+    {
+     "name": "Salem Blue",
+     "hex": "#66A9D3"
+    },
+    {
+     "name": "Desert Mauve",
+     "hex": "#E8D2D6"
+    },
+    {
+     "name": "Crow Black",
+     "hex": "#263145"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Taupe Brown",
+     "hex": "#483C30"
+    },
+    {
+     "name": "Epic Green",
+     "hex": "#8D8D75"
+    },
+    {
+     "name": "Morocco Sand",
+     "hex": "#ECE3CC"
+    },
+    {
+     "name": "Rust Orange",
+     "hex": "#C45508"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Oily Purple",
+     "hex": "#2D0F47"
+    },
+    {
+     "name": "Venus Violet",
+     "hex": "#7A6DC0"
+    },
+    {
+     "name": "Minute Mauve",
+     "hex": "#F2E4F5"
+    },
+    {
+     "name": "Parrot Green",
+     "hex": "#8DB051"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
