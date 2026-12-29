@@ -1,0 +1,97 @@
+{
+ "part": 17,
+ "caption": "4 color combos for your next design (pt.17)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Permanent Green",
+     "hex": "#005437"
+    },
+    {
+     "name": "Simply Violet",
+     "hex": "#A6A1D7"
+    },
+    {
+     "name": "Possibly Pink",
+     "hex": "#F3DACE"
+    },
+    {
+     "name": "Black Violet",
+     "hex": "#2B2C42"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Oxford Brick",
+     "hex": "#743B39"
+    },
+    {
+     "name": "Rally Green",
+     "hex": "#7EC083"
+    },
+    {
+     "name": "Blush Sky",
+     "hex": "#DEE1ED"
+    },
+    {
+     "name": "Angel Green",
+     "hex": "#004225"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Poisonous Purple",
+     "hex": "#2A0134"
+    },
+    {
+     "name": "Perpetual Purple",
+     "hex": "#584D75"
+    },
+    {
+     "name": "Lingering Lilac",
+     "hex": "#E6DEF0"
+    },
+    {
+     "name": "Festival Green",
+     "hex": "#6EA43C"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Bright Brown",
+     "hex": "#533B32"
+    },
+    {
+     "name": "Stone Grey",
+     "hex": "#9F9484"
+    },
+    {
+     "name": "Melon Pink",
+     "hex": "#F1D4C4"
+    },
+    {
+     "name": "Dark Salmon",
+     "hex": "#C85A53"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
