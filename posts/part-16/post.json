@@ -1,0 +1,97 @@
+{
+ "part": 16,
+ "caption": "4 color combos for your next design (pt.16)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Classic Rose",
+     "hex": "#FBCCE7"
+    },
+    {
+     "name": "Second Blush",
+     "hex": "#E89AAD"
+    },
+    {
+     "name": "Raw Copper",
+     "hex": "#C46B51"
+    },
+    {
+     "name": "Berry Chocolate",
+     "hex": "#3F000F"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Dark Onyx",
+     "hex": "#2E2D30"
+    },
+    {
+     "name": "Crown Gold",
+     "hex": "#B48C60"
+    },
+    {
+     "name": "Sherry Cream",
+     "hex": "#F9E4DB"
+    },
+    {
+     "name": "Quite Coral",
+     "hex": "#C76356"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Navy Black",
+     "hex": "#263032"
+    },
+    {
+     "name": "Green Cyan",
+     "hex": "#009966"
+    },
+    {
+     "name": "Soft Mint",
+     "hex": "#E6F9F1"
+    },
+    {
+     "name": "Eccentric Magenta",
+     "hex": "#B576A7"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Moroccan Blue",
+     "hex": "#115674"
+    },
+    {
+     "name": "Opera Mauve",
+     "hex": "#B784A7"
+    },
+    {
+     "name": "More Mint",
+     "hex": "#E6E8C5"
+    },
+    {
+     "name": "Lava Black",
+     "hex": "#352F36"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
