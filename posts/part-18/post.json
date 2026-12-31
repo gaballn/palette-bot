@@ -1,0 +1,97 @@
+{
+ "part": 18,
+ "caption": "4 color combos for your next design (pt.18)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Night Brown",
+     "hex": "#44281B"
+    },
+    {
+     "name": "York Beige",
+     "hex": "#AA987F"
+    },
+    {
+     "name": "Fading Fog",
+     "hex": "#E8E4E0"
+    },
+    {
+     "name": "Tile Red",
+     "hex": "#C76B4A"
+    }
+   ]
+  },
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Lavender Sky",
+     "hex": "#DBD7F2"
+    },
+    {
+     "name": "Glass Violet",
+     "hex": "#B7A2CC"
+    },
+    {
+     "name": "Radiant Orchid",
+     "hex": "#AD5E99"
+    },
+    {
+     "name": "Dark Purple",
+     "hex": "#35063E"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Rum Chocolate",
+     "hex": "#450E15"
+    },
+    {
+     "name": "Signal Pink",
+     "hex": "#B15384"
+    },
+    {
+     "name": "Misty Rose",
+     "hex": "#FFE4E1"
+    },
+    {
+     "name": "Ming Green",
+     "hex": "#41B57E"
+    }
+   ]
+  },
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Wild Brown",
+     "hex": "#47241A"
+    },
+    {
+     "name": "Threshold Taupe",
+     "hex": "#AC9A8A"
+    },
+    {
+     "name": "Cool Cream",
+     "hex": "#FBE5D9"
+    },
+    {
+     "name": "Hearty Orange",
+     "hex": "#B44B34"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
