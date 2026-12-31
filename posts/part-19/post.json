@@ -1,0 +1,97 @@
+{
+ "part": 19,
+ "caption": "4 color combos for your next design (pt.19)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "earthy",
+   "colors": [
+    {
+     "name": "Dark Charcoal",
+     "hex": "#333232"
+    },
+    {
+     "name": "Exploring Khaki",
+     "hex": "#AA9A79"
+    },
+    {
+     "name": "Winter Peach",
+     "hex": "#EBD9D0"
+    },
+    {
+     "name": "Burnt Orange",
+     "hex": "#CC5500"
+    }
+   ]
+  },
+  {
+   "kind": "monochrome_accent",
+   "colors": [
+    {
+     "name": "Midnight Purple",
+     "hex": "#280137"
+    },
+    {
+     "name": "Virtual Violet",
+     "hex": "#66537F"
+    },
+    {
+     "name": "Soft Lavender",
+     "hex": "#F6E5F6"
+    },
+    {
+     "name": "Ceramic Green",
+     "hex": "#3BB773"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Chubby Chocolate",
+     "hex": "#613521"
+    },
+    {
+     "name": "Melon Green",
+     "hex": "#74AC8D"
+    },
+    {
+     "name": "Japan Blush",
+     "hex": "#DDD6F3"
+    },
+    {
+     "name": "Dracula Orchid",
+     "hex": "#2C3539"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Granite Black",
+     "hex": "#313238"
+    },
+    {
+     "name": "Imperial Green",
+     "hex": "#408750"
+    },
+    {
+     "name": "Sea Pearl",
+     "hex": "#E0E9E4"
+    },
+    {
+     "name": "Soft Purple",
+     "hex": "#A66FB5"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
