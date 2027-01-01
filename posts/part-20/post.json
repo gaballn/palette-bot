@@ -1,0 +1,97 @@
+{
+ "part": 20,
+ "caption": "4 color combos for your next design (pt.20)\n\nSave it for later 🎨\n\n#colorpalette #graphicdesign #uidesign",
+ "palettes": [
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Diamond Black",
+     "hex": "#2B303E"
+    },
+    {
+     "name": "Palace Blue",
+     "hex": "#3973C0"
+    },
+    {
+     "name": "Placebo Pink",
+     "hex": "#FCEBFA"
+    },
+    {
+     "name": "Molten Bronze",
+     "hex": "#C69C04"
+    }
+   ]
+  },
+  {
+   "kind": "complement",
+   "colors": [
+    {
+     "name": "Hull Red",
+     "hex": "#4D140B"
+    },
+    {
+     "name": "Pasadena Rose",
+     "hex": "#A84A49"
+    },
+    {
+     "name": "Hush Pink",
+     "hex": "#F8E9E2"
+    },
+    {
+     "name": "Panorama Blue",
+     "hex": "#35BDC8"
+    }
+   ]
+  },
+  {
+   "kind": "triad_muted",
+   "colors": [
+    {
+     "name": "Gardener Green",
+     "hex": "#5E602A"
+    },
+    {
+     "name": "Xavier Blue",
+     "hex": "#6AB4E0"
+    },
+    {
+     "name": "Weak Pink",
+     "hex": "#ECDEE5"
+    },
+    {
+     "name": "Maritime Blue",
+     "hex": "#2D3145"
+    }
+   ]
+  },
+  {
+   "kind": "analogous",
+   "colors": [
+    {
+     "name": "Niagara Mist",
+     "hex": "#C5E8EE"
+    },
+    {
+     "name": "Sacred Blue",
+     "hex": "#97B9E0"
+    },
+    {
+     "name": "True Lavender",
+     "hex": "#7E89C8"
+    },
+    {
+     "name": "Mighty Midnight",
+     "hex": "#000133"
+    }
+   ]
+  }
+ ],
+ "images": [
+  "00_cover.png",
+  "01_palette.png",
+  "02_palette.png",
+  "03_palette.png",
+  "04_palette.png"
+ ]
+}
